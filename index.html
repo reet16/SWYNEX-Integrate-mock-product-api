@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storefront — Mock Product API</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Retail Storefront</h1>
+        <p class="subtitle">Mock Product API Integration (Simulated Practice Data)</p>
+      </div>
+      <div class="controls" aria-label="Mock API Simulation Controls">
+        <button id="btn-normal" class="btn btn-primary" type="button">Load Normal</button>
+        <button id="btn-empty" class="btn" type="button">Simulate Empty</button>
+        <button id="btn-error" class="btn btn-danger" type="button">Simulate Error</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <div class="filter-group">
+        <label for="category-filter">Category:</label>
+        <select id="category-filter">
+          <option value="ALL">All Categories</option>
+        </select>
+      </div>
+      <div id="status-badge" class="status-badge">Ready</div>
+    </section>
+
+    <!-- State Container: Loading / Empty / Error -->
+    <section id="state-message" class="state-box" hidden aria-live="polite"></section>
+
+    <!-- Product Grid -->
+    <section id="product-grid" class="product-grid" aria-label="Product catalog"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>SWYNEX Frontend Developer Internship — Task 3: Integrate Mock Product API</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
